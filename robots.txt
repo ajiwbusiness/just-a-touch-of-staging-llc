@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://just-a-touch-of-staging-llc-st-louis.pages.dev/sitemap.xml
